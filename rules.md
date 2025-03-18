@@ -83,7 +83,7 @@ to allow them.
 | `buckteeth` | [basic](#basic) | `bucktoothed`, `buckteeth` | `person with prominent teeth`, `prominent teeth` |
 | `bugreport` | [basic](#basic) | `bugreport` | `bug report`, `snapshot` |
 | `calendar-girl` | [basic](#basic) | `calendar girl` | `model` |
-| `call-girl` | [basic](#basic) | `call girl` | `escort`, `prostitute`, `sex worker` |
+| `call-girl` | [basic](#basic) | `call girl` | `escort`, `sex worker` |
 | `cameraman-camerawoman` | [or](#or) | `camerawoman` (female), `cameraman` (male) | `camera operator`, `camera person` |
 | `cameramen-camerawomen` | [or](#or) | `camerawomen` (female), `cameramen` (male) | `camera operators` |
 | `cattleman-cattlewoman` | [or](#or) | `cattlewoman` (female), `cattleman` (male) | `cattle rancher` |
@@ -340,6 +340,7 @@ to allow them.
 | `powwow` | [basic](#basic) | `pow wow`, `powwow` | `conference`, `gathering`, `meeting` |
 | `prince-princess` | [or](#or) | `princess` (female), `prince` (male) | `heir` |
 | `princes-princesses` | [or](#or) | `princesses` (female), `princes` (male) | `heirs` |
+| `prostitute` | [basic](#basic) | `prostitute` | `sex worker`, `escort` |
 | `psychotic` | [basic](#basic) | `psychotic`, `suffers from psychosis`, `suffering from psychosis`, `afflicted with psychosis`, `victim of psychosis` | `person with a psychotic condition`, `person with psychosis` |
 | `pull-the-trigger` | [basic](#basic) | `pull the trigger` | `go for it`, `take a chance`, `make a move`, `take action` |
 | `quadriplegic` | [basic](#basic) | `quadriplegic` | `person with quadriplegia` |
