@@ -460,6 +460,18 @@ test('retext-equality', async function (t) {
     ])
   })
 
+  await t.test(
+    'should support `kill two birds with one stone`',
+    async function () {
+      assert.deepEqual(
+        await process('We can kill two birds with one stone here.'),
+        [
+          '1:8-1:37: Unexpected potentially insensitive use of `kill two birds with one stone`, in somes cases `solve two problems at once`, `achieve two goals at once` may be better'
+        ]
+      )
+    }
+  )
+
   await t.test('should support `dummy`', async function () {
     assert.deepEqual(
       await process(
