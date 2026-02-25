@@ -18,4 +18,4 @@ jobs:
       matrix:
         node:
           - lts/gallium
-          - node
+          - lts/*
