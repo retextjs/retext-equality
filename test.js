@@ -30,6 +30,7 @@ test('retext-equality', async function (t) {
         ancestors: [],
         column: 19,
         fatal: false,
+        file: '',
         message:
           'Unexpected potentially insensitive use of `birth defect`, in somes cases `has a disability`, `person with a disability`, `people with disabilities` may be better',
         line: 1,
