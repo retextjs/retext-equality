@@ -30,6 +30,7 @@ test('retext-equality', async function (t) {
         ancestors: [],
         column: 19,
         fatal: false,
+        file: '',
         message:
           'Unexpected potentially insensitive use of `birth defect`, in somes cases `has a disability`, `person with a disability`, `people with disabilities` may be better',
         line: 1,
@@ -459,6 +460,18 @@ test('retext-equality', async function (t) {
       '1:17-1:34: Unexpected potentially insensitive use of `preferred pronoun`, in somes cases `pronoun`, `pronouns` may be better'
     ])
   })
+
+  await t.test(
+    'should support `kill two birds with one stone`',
+    async function () {
+      assert.deepEqual(
+        await process('We can kill two birds with one stone here.'),
+        [
+          '1:8-1:37: Unexpected potentially insensitive use of `kill two birds with one stone`, in somes cases `solve two problems at once`, `achieve two goals at once` may be better'
+        ]
+      )
+    }
+  )
 
   await t.test('should support `dummy`', async function () {
     assert.deepEqual(

@@ -17,3 +17,10 @@
     - take action
   inconsiderate:
     - pull the trigger
+- type: basic
+  note: Avoid idioms that describe violence toward animals.
+  considerate:
+    - solve two problems at once
+    - achieve two goals at once
+  inconsiderate:
+    - kill two birds with one stone

@@ -233,6 +233,7 @@ to allow them.
 | `journeyman-journeywoman` | [or](#or) | `journeywoman` (female), `journeyman` (male) | `journeyperson` |
 | `journeymen-journeywomen` | [or](#or) | `journeywomen` (female), `journeymen` (male) | `journeypersons` |
 | `just` | [basic](#basic) | `just` | |
+| `kill-two-birds-with-one-stone` | [basic](#basic) | `kill two birds with one stone` | `solve two problems at once`, `achieve two goals at once` |
 | `king-queen` | [or](#or) | `empress` (female), `queen` (female), `emperor` (male), `king` (male) | `ruler` |
 | `kingmaker-queenmaker` | [or](#or) | `queenmaker` (female), `kingmaker` (male) | `power behind the throne` |
 | `kings-queens` | [or](#or) | `empresses` (female), `queens` (female), `emperors` (male), `kings` (male) | `rulers` |
